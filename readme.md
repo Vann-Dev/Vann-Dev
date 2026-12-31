@@ -1,97 +1,57 @@
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/Vann-Dev/Vann-Dev/refs/heads/main/vd-logo.png"
-  width="40%"
-  alt="Vann-Dev Logo"
-/>
+# Stevan Vincent
 
-# Hi 👋, I'm Vann
+**Fullstack Software Engineer** · React, TypeScript, Go · Tangerang Selatan, Indonesia
+
+[![Open to full-time roles](https://img.shields.io/badge/OPEN%20TO%20FULL--TIME%20ROLES-101010?style=for-the-badge&logoColor=white)](https://www.vann.my.id/hire)
+
+[Portfolio](https://www.vann.my.id) · [Hire me](https://www.vann.my.id/hire) · [CV](https://cv.vann.my.id) · [LinkedIn](https://www.linkedin.com/in/stevanvincent/) · [Email](mailto:me@vann.my.id)
+
 </div>
 
-###
+---
+
+I build web products end to end: React and TypeScript interfaces, Go and Laravel backends, and AI features that solve real business problems.
+
+I'm a Frontend Developer (part-time) at **PT Diviza Global Sinergi**, building workforce products for occupational health, recruitment, contracts and payroll used by **7,000+ people** across Indonesia. Earlier, I built a corporate website and product catalogue for **PT Mantera Murni Internasional** that now serves **10,000+ visitors every month**.
+
+I'm looking for a **full-time Software Engineer (Fullstack)** role — onsite in Jakarta or Tangerang, hybrid in Jakarta, or remote in Indonesia.
+
+## Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,nodejs,go,laravel,postgres,tailwind,prisma,docker,firebase,redis" alt="React, TypeScript, Next.js, Node.js, Go, Laravel, PostgreSQL, Tailwind CSS, Prisma, Docker, Firebase, Redis" />
+</p>
+
+## Selected work
+
+| Project | What it does | Stack | Traction |
+| --- | --- | --- | --- |
+| [GachaStore](https://www.vann.my.id/works/gachastore) | Automated B2C marketplace; orders processed end to end in about a minute | REST APIs, Webhooks, PostgreSQL, Redis | 7,200+ transactions, 97% success rate |
+| [Snapldr](https://www.vann.my.id/works/snapldr) | Real-time virtual photobooth with low-latency video | Go, WebSocket, WebRTC, AWS S3 | Group photos composed in 3–5 seconds |
+| [ParleyAi](https://www.vann.my.id/works/parleyai) | Embeddable AI agent that negotiates prices | Next.js, OpenAI API, PostgreSQL, Prisma | 40 negotiation simulations without breaking the price floor |
+| [Overtunes](https://www.vann.my.id/works/overtunes) | Discord music bot with real-time audio streaming | Node.js, Discord.js | 6,000+ servers, 14,000+ users |
+| [Miru](https://www.vann.my.id/works/miru) | Anime mobile entertainment app | React Native, TypeScript, Firebase | 1,000+ Google Play downloads |
+
+## Experience
+
+- **Frontend Developer (Part-time)** · PT Diviza Global Sinergi · Feb 2026 – now
+  Building React and TypeScript applications for MCU, recruitment, contracts and payroll workflows, from functional spec to API integration.
+- **Freelance Frontend Developer** · PT Mantera Murni Internasional · Feb 2025 – Apr 2025
+  Built a corporate website and self-service product catalogue with Laravel and Filament PHP.
+
+## GitHub activity
 
 <div align="center">
-  <img src="./profile/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=Vann-Dev&locale=en&mode=daily&theme=tokyonight&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="./profile/top-langs.svg" height="150" alt="languages graph"  />
+  <img src="./profile/stats.svg" height="160" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" height="160" alt="Top languages" />
 </div>
 
-___
-
-###
+---
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="30" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nodejs" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=firebase" height="30" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=lua" height="30" alt="lua logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postman" height="30" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="30" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=redis" height="30" alt="redis logo"  />
+
+**Have a full-time role that fits?** [Email me](mailto:me@vann.my.id) or open the [recruiter page](https://www.vann.my.id/hire).
+
 </div>
-
-###
-
-<div align="center">
-  <a href="https://www.youtube.com/channel/UCVlibMm60_iCMwH45YkFuhg" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.instagram.com/vannfrv/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="https://discord.com/users/435497505883422721" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/stevanvincent/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-<br clear="both">
-
-<div align="center" style="display: flex;">  
-  <img src="https://komarev.com/ghpvc/?username=Vann-Dev&color=A109C5" alt="Views" />
-  <img src="https://wakatime.com/badge/user/018d3b7b-b0a0-4749-bd25-8190f66f3c83.svg" alt="Wakatime" />
-</div>
-
-
-<img src="https://raw.githubusercontent.com/Vann-Dev/Vann-Dev/output/snake.svg" alt="Snake animation" />
-
-###
-
-<a href="https://discord.com/users/435497505883422721" target="_blank">
-	<img width="50%" align="left" alt="Discord Status" src="https://lanyard.cnrad.dev/api/435497505883422721?bg=1f1f1f&borderRadius=5px">
-</a>
-<a href="https://wakatime.com/@Vann" target="_blank">
-	<img width="50%" align="left" alt="Weekly Stats" src="https://github-readme-stats.vercel.app/api/wakatime?username=Vann&border_radius=5px&theme=dark&bg_color=1f1f1f&border_color=1f1f1f&icon_color=58a6ff&show_icons=true&disable_animations=true&custom_title=Weekly%20Stats">
-</a>
-<img width="50%" align="left" alt="Spotify Latest Songs" src="https://spotify-recently-played-readme.vercel.app/api?user=28uaoru49bvxtdpxygbcfc2le&count=10">
-
-###
