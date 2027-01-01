@@ -28,7 +28,7 @@ I'm looking for a **full-time Software Engineer (Fullstack)** role — onsite in
 
 | Project | What it does | Stack | Traction |
 | --- | --- | --- | --- |
-| [GachaStore](https://www.vann.my.id/works/gachastore) | Automated B2C marketplace; orders processed end to end in about a minute | REST APIs, Webhooks, PostgreSQL, Redis | 7,200+ transactions, 97% success rate |
+| [GachaStore](https://www.vann.my.id/works/gachastore) | Automated B2C marketplace; orders processed end to end in about a minute | REST APIs, Webhooks, PostgreSQL, Redis | 8,275+ transactions, 97.6% success rate |
 | [Snapldr](https://www.vann.my.id/works/snapldr) | Real-time virtual photobooth with low-latency video | Go, WebSocket, WebRTC, AWS S3 | Group photos composed in 3–5 seconds |
 | [ParleyAi](https://www.vann.my.id/works/parleyai) | Embeddable AI agent that negotiates prices | Next.js, OpenAI API, PostgreSQL, Prisma | 40 negotiation simulations without breaking the price floor |
 | [Overtunes](https://www.vann.my.id/works/overtunes) | Discord music bot with real-time audio streaming | Node.js, Discord.js | 6,000+ servers, 14,000+ users |
